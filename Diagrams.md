@@ -3,3 +3,6 @@
 
 # E/R diagram
 ![er_diagram](https://github.com/tezkerek/minniebooks/assets/12715035/4d2dee96-053b-416c-bd59-5a359d0a444a)
+
+# UI mockup
+![ui](https://github.com/tezkerek/minniebooks/assets/12715035/acd2a0f8-d049-4249-afc8-e129116cc55f)
