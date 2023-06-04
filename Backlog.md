@@ -1,5 +1,3 @@
-# Backlog
-
 1. login, register
     * a user can login or create an account
 2. friend system
