@@ -1,3 +1,4 @@
+## Done
 1. login, register
     * a user can login or create an account
 2. friend system
@@ -18,9 +19,11 @@
     * a user can recommend a book to a friend with a short message attached
 10. reading progress updates
     * a user can post updates about a book they are starting, reading, or have finished
-11. quote posting
-    * a user can upload a meaningful quote from a book to be shared on the book's page
-12. activity feed
+11. activity feed
     * the user can see their friends' recent activity, such as posted reviews, progress updates
+
+## Future backlog
+12. quote posting
+    * a user can upload a meaningful quote from a book to be shared on the book's page
 13. typing speed test of a quote
     * users can test their typing skills on quotes from books
